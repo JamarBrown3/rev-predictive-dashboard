@@ -1,0 +1,16 @@
+# RStudio's own files: personal settings and history, not code
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Secrets never go in Git
+.env
+.Renviron
+
+# Deploy records: they hold your hosting account name
+rsconnect/
+
+# Mac and Node clutter
+.DS_Store
+node_modules/

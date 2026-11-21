@@ -1,0 +1,1442 @@
+[
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-08-27",
+    "revenue": 1395,
+    "orders": 166,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-08-28",
+    "revenue": 1537,
+    "orders": 181,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-08-29",
+    "revenue": 1953,
+    "orders": 232,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-08-30",
+    "revenue": 1634,
+    "orders": 194,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-08-31",
+    "revenue": 1280,
+    "orders": 153,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-01",
+    "revenue": 1315,
+    "orders": 151,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-02",
+    "revenue": 1349,
+    "orders": 158,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-03",
+    "revenue": 1455,
+    "orders": 179,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-04",
+    "revenue": 1456,
+    "orders": 177,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-05",
+    "revenue": 1847,
+    "orders": 223,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-06",
+    "revenue": 1802,
+    "orders": 223,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-07",
+    "revenue": 1297,
+    "orders": 153,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-08",
+    "revenue": 1322,
+    "orders": 152,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-09",
+    "revenue": 1455,
+    "orders": 169,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-10",
+    "revenue": 1394,
+    "orders": 164,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-11",
+    "revenue": 1497,
+    "orders": 186,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-12",
+    "revenue": 1981,
+    "orders": 225,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-13",
+    "revenue": 1748,
+    "orders": 216,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-14",
+    "revenue": 1348,
+    "orders": 163,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-15",
+    "revenue": 1372,
+    "orders": 162,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-16",
+    "revenue": 1487,
+    "orders": 184,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-17",
+    "revenue": 1539,
+    "orders": 178,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-18",
+    "revenue": 1554,
+    "orders": 194,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-19",
+    "revenue": 1806,
+    "orders": 208,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-20",
+    "revenue": 1833,
+    "orders": 218,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-21",
+    "revenue": 1269,
+    "orders": 151,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-22",
+    "revenue": 1434,
+    "orders": 178,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-23",
+    "revenue": 1464,
+    "orders": 183,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-24",
+    "revenue": 1467,
+    "orders": 172,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-25",
+    "revenue": 1732,
+    "orders": 208,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-26",
+    "revenue": 1956,
+    "orders": 236,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-27",
+    "revenue": 1728,
+    "orders": 201,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-28",
+    "revenue": 1321,
+    "orders": 153,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-29",
+    "revenue": 1358,
+    "orders": 161,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-09-30",
+    "revenue": 1418,
+    "orders": 163,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-01",
+    "revenue": 1422,
+    "orders": 176,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-02",
+    "revenue": 1666,
+    "orders": 196,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-03",
+    "revenue": 1878,
+    "orders": 227,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-04",
+    "revenue": 1855,
+    "orders": 212,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-05",
+    "revenue": 1435,
+    "orders": 169,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-06",
+    "revenue": 1405,
+    "orders": 160,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-07",
+    "revenue": 1496,
+    "orders": 179,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-08",
+    "revenue": 1480,
+    "orders": 176,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-09",
+    "revenue": 1527,
+    "orders": 175,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-10",
+    "revenue": 1964,
+    "orders": 236,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-11",
+    "revenue": 1805,
+    "orders": 224,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-12",
+    "revenue": 1434,
+    "orders": 170,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-13",
+    "revenue": 1450,
+    "orders": 180,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-14",
+    "revenue": 1513,
+    "orders": 178,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-15",
+    "revenue": 1646,
+    "orders": 187,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-16",
+    "revenue": 1710,
+    "orders": 201,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-17",
+    "revenue": 2084,
+    "orders": 248,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-18",
+    "revenue": 1824,
+    "orders": 214,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-19",
+    "revenue": 1435,
+    "orders": 163,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-20",
+    "revenue": 1519,
+    "orders": 188,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-21",
+    "revenue": 1433,
+    "orders": 168,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-22",
+    "revenue": 1693,
+    "orders": 205,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-23",
+    "revenue": 1826,
+    "orders": 220,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-24",
+    "revenue": 2179,
+    "orders": 255,
+    "event": null
+  },
+  {
+    "business": "coffee",
+    "name": "Corner coffee shop",
+    "date": "2026-10-25",
+    "revenue": 1845,
+    "orders": 224,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-08-27",
+    "revenue": 2842,
+    "orders": 65,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-08-28",
+    "revenue": 3705,
+    "orders": 82,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-08-29",
+    "revenue": 3789,
+    "orders": 85,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-08-30",
+    "revenue": 3758,
+    "orders": 78,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-08-31",
+    "revenue": 2868,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-01",
+    "revenue": 2928,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-02",
+    "revenue": 2746,
+    "orders": 57,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-03",
+    "revenue": 3284,
+    "orders": 72,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-04",
+    "revenue": 3862,
+    "orders": 88,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-05",
+    "revenue": 3965,
+    "orders": 85,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-06",
+    "revenue": 4143,
+    "orders": 93,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-07",
+    "revenue": 2948,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-08",
+    "revenue": 2760,
+    "orders": 58,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-09",
+    "revenue": 2849,
+    "orders": 61,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-10",
+    "revenue": 3127,
+    "orders": 68,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-11",
+    "revenue": 4083,
+    "orders": 86,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-12",
+    "revenue": 4353,
+    "orders": 91,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-13",
+    "revenue": 4031,
+    "orders": 85,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-14",
+    "revenue": 2958,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-15",
+    "revenue": 2885,
+    "orders": 63,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-16",
+    "revenue": 3284,
+    "orders": 68,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-17",
+    "revenue": 3434,
+    "orders": 74,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-18",
+    "revenue": 3791,
+    "orders": 79,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-19",
+    "revenue": 3997,
+    "orders": 88,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-20",
+    "revenue": 4232,
+    "orders": 95,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-21",
+    "revenue": 3018,
+    "orders": 63,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-22",
+    "revenue": 3183,
+    "orders": 73,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-23",
+    "revenue": 3206,
+    "orders": 69,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-24",
+    "revenue": 3487,
+    "orders": 77,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-25",
+    "revenue": 3869,
+    "orders": 88,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-26",
+    "revenue": 3963,
+    "orders": 89,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-27",
+    "revenue": 4234,
+    "orders": 96,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-28",
+    "revenue": 3042,
+    "orders": 63,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-29",
+    "revenue": 3222,
+    "orders": 72,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-09-30",
+    "revenue": 3074,
+    "orders": 65,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-01",
+    "revenue": 3464,
+    "orders": 77,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-02",
+    "revenue": 3818,
+    "orders": 80,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-03",
+    "revenue": 4570,
+    "orders": 96,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-04",
+    "revenue": 4379,
+    "orders": 100,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-05",
+    "revenue": 2916,
+    "orders": 62,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-06",
+    "revenue": 3269,
+    "orders": 73,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-07",
+    "revenue": 3278,
+    "orders": 73,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-08",
+    "revenue": 3372,
+    "orders": 73,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-09",
+    "revenue": 4535,
+    "orders": 104,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-10",
+    "revenue": 8628,
+    "orders": 188,
+    "event": "Fall sale"
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-11",
+    "revenue": 7537,
+    "orders": 157,
+    "event": "Fall sale"
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-12",
+    "revenue": 5914,
+    "orders": 126,
+    "event": "Fall sale"
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-13",
+    "revenue": 6534,
+    "orders": 138,
+    "event": "Fall sale"
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-14",
+    "revenue": 3593,
+    "orders": 81,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-15",
+    "revenue": 3355,
+    "orders": 71,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-16",
+    "revenue": 4390,
+    "orders": 95,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-17",
+    "revenue": 4777,
+    "orders": 102,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-18",
+    "revenue": 4521,
+    "orders": 97,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-19",
+    "revenue": 3092,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-20",
+    "revenue": 3204,
+    "orders": 67,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-21",
+    "revenue": 3612,
+    "orders": 82,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-22",
+    "revenue": 3487,
+    "orders": 73,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-23",
+    "revenue": 4171,
+    "orders": 91,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-24",
+    "revenue": 4410,
+    "orders": 98,
+    "event": null
+  },
+  {
+    "business": "games",
+    "name": "Online game store",
+    "date": "2026-10-25",
+    "revenue": 4205,
+    "orders": 88,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-08-27",
+    "revenue": 904,
+    "orders": 59,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-08-28",
+    "revenue": 1013,
+    "orders": 68,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-08-29",
+    "revenue": 1377,
+    "orders": 94,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-08-30",
+    "revenue": 1065,
+    "orders": 70,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-08-31",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-01",
+    "revenue": 831,
+    "orders": 56,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-02",
+    "revenue": 809,
+    "orders": 54,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-03",
+    "revenue": 955,
+    "orders": 63,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-04",
+    "revenue": 1167,
+    "orders": 83,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-05",
+    "revenue": 1458,
+    "orders": 98,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-06",
+    "revenue": 1044,
+    "orders": 72,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-07",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-08",
+    "revenue": 786,
+    "orders": 53,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-09",
+    "revenue": 814,
+    "orders": 55,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-10",
+    "revenue": 883,
+    "orders": 60,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-11",
+    "revenue": 1159,
+    "orders": 81,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-12",
+    "revenue": 1391,
+    "orders": 96,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-13",
+    "revenue": 1039,
+    "orders": 69,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-14",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-15",
+    "revenue": 769,
+    "orders": 53,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-16",
+    "revenue": 859,
+    "orders": 60,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-17",
+    "revenue": 929,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-18",
+    "revenue": 1021,
+    "orders": 69,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-19",
+    "revenue": 1303,
+    "orders": 89,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-20",
+    "revenue": 1181,
+    "orders": 78,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-21",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-22",
+    "revenue": 773,
+    "orders": 51,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-23",
+    "revenue": 827,
+    "orders": 58,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-24",
+    "revenue": 912,
+    "orders": 61,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-25",
+    "revenue": 1059,
+    "orders": 74,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-26",
+    "revenue": 1390,
+    "orders": 91,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-27",
+    "revenue": 1106,
+    "orders": 78,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-28",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-29",
+    "revenue": 821,
+    "orders": 57,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-09-30",
+    "revenue": 797,
+    "orders": 53,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-01",
+    "revenue": 906,
+    "orders": 60,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-02",
+    "revenue": 1044,
+    "orders": 72,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-03",
+    "revenue": 1302,
+    "orders": 92,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-04",
+    "revenue": 1047,
+    "orders": 70,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-05",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-06",
+    "revenue": 770,
+    "orders": 56,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-07",
+    "revenue": 867,
+    "orders": 59,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-08",
+    "revenue": 790,
+    "orders": 57,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-09",
+    "revenue": 1004,
+    "orders": 70,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-10",
+    "revenue": 1311,
+    "orders": 91,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-11",
+    "revenue": 1004,
+    "orders": 70,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-12",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-13",
+    "revenue": 767,
+    "orders": 51,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-14",
+    "revenue": 773,
+    "orders": 55,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-15",
+    "revenue": 801,
+    "orders": 56,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-16",
+    "revenue": 1039,
+    "orders": 69,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-17",
+    "revenue": 2165,
+    "orders": 152,
+    "event": "Catering order"
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-18",
+    "revenue": 1100,
+    "orders": 75,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-19",
+    "revenue": 0,
+    "orders": 0,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-20",
+    "revenue": 757,
+    "orders": 51,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-21",
+    "revenue": 795,
+    "orders": 54,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-22",
+    "revenue": 838,
+    "orders": 59,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-23",
+    "revenue": 992,
+    "orders": 66,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-24",
+    "revenue": 1249,
+    "orders": 88,
+    "event": null
+  },
+  {
+    "business": "bakery",
+    "name": "Neighborhood bakery",
+    "date": "2026-10-25",
+    "revenue": 979,
+    "orders": 70,
+    "event": null
+  }
+]

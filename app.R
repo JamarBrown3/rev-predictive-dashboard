@@ -6,7 +6,8 @@ library(bslib)
 
 sales <- load_sales()
 
-# REV's light colors and fonts (from client/src/styles/tokens.css).
+# REV's colors and fonts (from client/src/styles/tokens.css). These are the
+# light ones; www/rev.css swaps in the dark ones when dark mode is on.
 rev_theme <- bs_theme(
   version = 5,
   bg = "#ffffff",
@@ -26,9 +27,17 @@ table_toggle <- function(output_id) {
 }
 
 ui <- page_sidebar(
-  title = "REV Forecast: what happens next",
+  window_title = "REV Forecast: what happens next", # the browser tab's name
+  title = div(
+    class = "d-flex align-items-center justify-content-between w-100 gap-2",
+    "REV Forecast: what happens next",
+    # Light/dark switch. It starts with what the visitor's device prefers.
+    input_dark_mode(id = "mode")
+  ),
   theme = rev_theme,
   fillable = FALSE, # let the page scroll instead of squeezing cards to fit
+  # Shiny serves everything in www/, so the browser finds this at /rev.css.
+  tags$head(tags$link(rel = "stylesheet", href = "rev.css")),
   sidebar = sidebar(
     selectInput("business", "Business", choices = business_choices(sales)),
     radioButtons("horizon", "Forecast length",
@@ -85,9 +94,11 @@ server <- function(input, output, session) {
                                   skip_events = input$skip_events))
   accuracy <- reactive(check_accuracy(days(), skip_events = input$skip_events))
   error <- reactive(typical_error(accuracy()))
+  # TRUE when the light/dark switch is on dark, so the charts can match.
+  dark <- reactive(identical(input$mode, "dark"))
 
   output$sentences <- renderUI({
-    sentences <-  forecast_sentences(days()$name[1], days(), ahead(), error())
+    sentences <- forecast_sentences(days()$name[1], days(), ahead(), error())
     tags$ul(class = "mb-0", lapply(sentences, tags$li))
   })
 
@@ -95,15 +106,15 @@ server <- function(input, output, session) {
   output$total_days <- renderText(paste("over the next", nrow(ahead()), "days"))
 
   best <- reactive(ahead()[which.max(ahead()$forecast), ])
-  output$best_amount <-  renderText(money(best()$forecast))
+  output$best_amount <- renderText(money(best()$forecast))
   output$best_day <- renderText(nice_date(best()$date))
 
-  output$miss <-  renderText(paste0(money(error()$dollars), " (", round(100 * error()$percent), "%)"))
+  output$miss <- renderText(paste0(money(error()$dollars), " (", round(100 * error()$percent), "%)"))
   output$last_week <- renderText(money(error()$last_week_dollars))
 
   output$forecast_chart <- plotly::renderPlotly(forecast_chart(days(), ahead(),
-                                                               input$skip_events))
-  output$accuracy_chart <- plotly::renderPlotly(accuracy_chart(accuracy()))
+                                                               input$skip_events, dark = dark()))
+  output$accuracy_chart <- plotly::renderPlotly(accuracy_chart(accuracy(), dark = dark()))
 
   output$forecast_table <- renderTable(forecast_table(ahead()), align = "lrrr")
   output$accuracy_table <- renderTable(accuracy_table(accuracy()), align = "lrrrl")

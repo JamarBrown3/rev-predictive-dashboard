@@ -1,0 +1,81 @@
+/*
+  REV Forecast: light and dark colors from REV's tokens.css.
+
+  Bootstrap (through bslib) reads its colors from --bs-* variables, and the
+  light/dark switch sets data-bs-theme="light" or "dark" on the page. So we
+  only change the variables for each mode, and Bootstrap does the rest.
+
+  --bs-body-bg is the card color (cards, inputs and tables sit on it), and
+  --rev-page is the page behind the cards, a shade darker, like REV.
+*/
+
+[data-bs-theme="light"] {
+  --rev-page: #eef2f6;          /* --bg */
+  --rev-focus: #b0103f;         /* --focus */
+  --bs-body-bg: #ffffff;        /* --surface */
+  --bs-body-color: #121b28;     /* --text */
+  --bs-secondary-color: #5b6878; /* --muted: small grey text, 5.5:1 */
+  --bs-border-color: #cbd4df;   /* --line */
+}
+
+[data-bs-theme="dark"] {
+  --rev-page: #101826;          /* --bg */
+  --rev-focus: #ff8fae;         /* --focus */
+  --bs-body-bg: #172231;        /* --surface */
+  --bs-body-bg-rgb: 23, 34, 49;
+  --bs-body-color: #e9eef5;     /* --text */
+  --bs-body-color-rgb: 233, 238, 245;
+  --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #b4c1d1; /* --text-2: small grey text on dark */
+  --bs-border-color: #2b3b52;   /* --line */
+  --bs-link-color: #ff7a9c;     /* --ruby-text */
+  --bs-link-color-rgb: 255, 122, 156;
+  --bs-link-hover-color: #ff8fae;
+  --bs-link-hover-color-rgb: 255, 143, 174;
+}
+
+/* The page behind the cards. */
+body,
+.bslib-page-sidebar > .bslib-sidebar-layout > .main {
+  background-color: var(--rev-page);
+}
+
+/* Tables take the card color instead of their own. */
+.table {
+  --bs-table-bg: transparent;
+}
+
+/* Input borders 3:1 against the background, so the controls are easy to see
+   (REV's --line-strong). */
+[data-bs-theme="light"] {
+  --rev-control-border: #7d8b9d;
+}
+
+[data-bs-theme="dark"] {
+  --rev-control-border: #6a7f9e;
+}
+
+.form-check-input:not(:checked),
+.form-select,
+.form-control,
+.selectize-input {
+  border-color: var(--rev-control-border);
+}
+
+/* In dark mode the switch and radio buttons use REV's brighter ruby, so they
+   stand out from the night blue (3:1 or better, like REV's buttons). */
+[data-bs-theme="dark"] .form-check-input:checked {
+  background-color: #d11b52;
+  border-color: #d11b52;
+}
+
+/* A clear focus ring for keyboard users, in REV's focus color. Bootstrap's
+   own ring is a pale glow that's hard to see. */
+.form-check-input:focus-visible,
+.form-select:focus-visible,
+.selectize-input.focus,
+summary:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--rev-focus);
+  outline-offset: 2px;
+}

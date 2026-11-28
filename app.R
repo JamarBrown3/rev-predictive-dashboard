@@ -38,9 +38,12 @@ table_toggle <- function(output_id) {
 
 # secure_app() shows a sign-in page first; the dashboard only loads after a
 # correct username and password.
-ui <- shinymanager::secure_app(
+ui <- accessible_page(shinymanager::secure_app(
   theme = rev_theme,
   language = "en",
+  # Hide shinymanager's floating "+" menu: keyboards can't reach it. The
+  # "Sign out" button in the header does the same job.
+  fab_position = "none",
   head_auth = tagList(
     tags$title("Sign in: REV Predictive Dashboard"), # the tab's name
     tags$link(rel = "stylesheet", href = "rev.css")
@@ -49,17 +52,25 @@ ui <- shinymanager::secure_app(
   window_title = "REV Predictive Dashboard", # the browser tab's name
   title = div(
     class = "d-flex align-items-center justify-content-between w-100 gap-2",
-    "REV Predictive Dashboard",
-    # Light/dark switch. It starts with what the visitor's device prefers.
-    input_dark_mode(id = "mode")
+    tags$h1(class = "rev-title", "REV Predictive Dashboard"),
+    div(
+      class = "d-flex align-items-center gap-2",
+      # Light/dark switch. It starts with what the visitor's device prefers.
+      input_dark_mode(id = "mode"),
+      # shinymanager signs the visitor out when this button is pressed.
+      actionButton(".shinymanager_logout", "Sign out",
+                   class = "btn-sm btn-outline-secondary text-nowrap")
+    )
   ),
   theme = rev_theme,
   fillable = FALSE, # let the page scroll instead of squeezing cards to fit
   # Shiny serves everything in www/, so the browser finds this at /rev.css.
   tags$head(tags$link(rel = "stylesheet", href = "rev.css")),
   sidebar = sidebar(
-    selectInput("business", "Business", choices = business_choices(sales)),
-    radioButtons("horizon", "Forecast length",
+    # selectize = FALSE uses the browser's own menu: best for keyboards and phones.
+    selectInput("business", "Business", choices = business_choices(sales),
+                selectize = FALSE),
+    radio_group("horizon", "Forecast length",
                  choices = c("7 days" = 7, "14 days" = 14), selected = 14, inline =
                    TRUE),
     input_switch("skip_events", "Treat sales events as one-offs", value = TRUE),
@@ -103,7 +114,7 @@ ui <- shinymanager::secure_app(
     p("The forecast uses ETS, a standard method that learns a business's normal level, its trend, and its weekly pattern, then rolls them forward. One-off days like a sale are left out first, because they aren't a normal week."),
     p("It has only 60 days to learn from, so it looks 14 days ahead at most. It can't know about future sales or holidays, so the likely range matters more than the single number.")
   )
-))
+)))
 
 server <- function(input, output, session) {
   # Checks the sign-in. Nothing below runs for a visitor until it passes.

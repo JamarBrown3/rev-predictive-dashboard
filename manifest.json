@@ -2666,10 +2666,13 @@
   },
   "files": {
     "app.R": {
-      "checksum": "1852eabf9a67bf1cd8ffa0180f65b9e1"
+      "checksum": "2df876f7524f13c4b99a21977c8d3440"
     },
     "data/rev-sample-business.json": {
       "checksum": "3f0a8b9f7b9dbffbdfee38b18cdfcb2b"
+    },
+    "R/accessibility.R": {
+      "checksum": "4371a6d3e1ffb49ff8a29e27372df77c"
     },
     "R/charts.R": {
       "checksum": "9b38361ad060b78c4b599bb1f331ae68"
@@ -2687,7 +2690,7 @@
       "checksum": "c946856204f5399159e32f1d8c38b800"
     },
     "www/rev.css": {
-      "checksum": "526277b1bc346493944b7e91f63a961e"
+      "checksum": "a78b8bcc449d0ce43f71d6f403210e2e"
     }
   },
   "users": null

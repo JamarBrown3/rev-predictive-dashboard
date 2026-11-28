@@ -100,3 +100,16 @@ button:focus-visible {
 .selectize-input input {
   font-size: 16px;
 }
+
+/* The browser's own menus (the Business picker) at 16px, for the same reason. */
+select.form-control {
+  font-size: 16px;
+}
+
+/* The page title in the header. It may wrap on small phones, so the
+   light/dark switch and Sign out button always fit beside it. */
+.rev-title {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}

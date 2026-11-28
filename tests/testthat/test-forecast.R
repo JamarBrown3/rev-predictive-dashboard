@@ -75,3 +75,21 @@ test_that("only the right password gets in", {
   expect_false(check("test-user", "wrong-password")$result)
   expect_false(check("someone-else", "test-only-password")$result)
 })
+
+test_that("every page says it's in English and drops shinymanager's hidden pickers", {
+  fake_secured_ui <- function(request) {
+    shiny::tagList(
+      shiny::selectInput("shinymanager_where", NULL, choices = "application"),
+      shiny::selectInput("shinymanager_language", NULL, choices = "en")
+    )
+  }
+  page <- accessible_page(fake_secured_ui)(list())
+  expect_equal(attr(page, "lang"), "en")
+  expect_false(grepl("shinymanager_where|shinymanager_language", as.character(page)))
+})
+
+test_that("the radio group's title isn't an orphaned label", {
+  html <- as.character(radio_group("horizon", "Forecast length", choices = c(7, 14)))
+  expect_false(grepl("<label[^>]*for=\"horizon\"", html))
+  expect_match(html, "<span[^>]*id=\"horizon-label\"")
+})

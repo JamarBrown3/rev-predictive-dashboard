@@ -18,7 +18,7 @@ Written November 18, 2026. Status: **proposal. Nothing is coded yet.** Read part
 | Filters | Business, forecast length (7 or 14 days), range (80% or 95%), and "Treat sales events as one-offs" (on/off). |
 | Tooltips | Date, actual or forecast amount, and the likely range, in plain words. |
 | Hosting | **Posit Connect Cloud** (free), deployed from a public GitHub repo. |
-| Login (`shinymanager`) | **Skip it for v1.** Reasons in part 8. |
+| Login (`shinymanager`) | **Added Nov 28.** A password sign-in, with the login kept in environment variables. See part 8. |
 
 ---
 
@@ -110,15 +110,15 @@ It weighs recent days more than old ones, then rolls the pattern forward. R's `f
 
 ### The test Claude ran on your real sample data
 
-Train on the first 46 days, predict the last 14, compare with what actually happened. Normal days only (not the sale days):
+Train on the first 46 days, predict the last 14, compare with what actually happened. Normal open days only (not the sale days). The simple guess repeats the last week before the test, so it never peeks at the answers:
 
-| Business | ETS, events taken out | "Same day last week" (the simple guess to beat) |
+| Business | ETS, events taken out | "Same as last week" (the simple guess to beat) |
 | --- | --- | --- |
 | Coffee shop | off by about **$83 a day (4.8%)** | off by $107 a day |
-| Game store | off by about **$214 a day (5.6%)** | off by $1,329 a day |
-| Bakery | off by about **$29 a day (3.6%)** | off by $36 a day |
+| Game store | off by about **$251 a day (6.6%)** | off by $1,329 a day |
+| Bakery | off by about **$35 a day (3.6%)** | off by $43 a day |
 
-Without taking the sale out, the game store forecast was off by **$2,209 a day**. That's the most useful lesson in this project, and the "Treat sales events as one-offs" switch in the app lets a visitor see it for themselves.
+Without taking the sale out, the game store forecast was off by **$2,423 a day (62%)**. That's the most useful lesson in this project, and the "Treat sales events as one-offs" switch in the app lets a visitor see it for themselves.
 
 Claude also tried ARIMA and STL models. ETS was as good or better on all three businesses and is the easiest to explain, so it's the one to use.
 
@@ -203,15 +203,14 @@ Your roadmap says shinyapps.io. Posit (who make Shiny) is moving shinyapps.io us
 
 What Connect Cloud needs from this folder: `app.R`, the `R/` folder, the `data/` JSON, and a `manifest.json` file that lists your R packages. You make that file with one command, `rsconnect::writeManifest()`.
 
-### Login (`shinymanager`): skip for v1
+### Login (`shinymanager`): added Nov 28
 
-Your roadmap mentions a `shinymanager` login. I'd leave it out for now:
+The plan was to skip it, but a password sign-in shows clients their dashboards can be private, so it's in:
 
-- **It's sample data.** There's nothing to protect, and a password just stops your client reviewer.
-- **The repo is public** on the free plan, so credentials can't go in it. They'd need Connect Cloud's secret settings, which is more secret handling for no benefit yet.
-- **REV already proves you can do secure logins** (Argon2id, sessions, CSRF, and an authenticator code). A second, weaker login doesn't add to that.
-
-Later, if you want a "client portal" demo, add it with the credentials stored only in the host's secret settings. If you agree, update the roadmap line in `CLAUDE.md` to match.
+- **Where the login lives:** `REV_DASHBOARD_USER` and `REV_DASHBOARD_PASSWORD_HASH` are environment variables. On the Mac they're in the project's `.Renviron` (Git ignores it). On Connect Cloud they go in the app's encrypted variables. They are never in the code or on GitHub.
+- **Only a hash is stored**, made with scrypt (N = 2^19, r = 8, p = 1, above OWASP's minimum). Make one in the Console with `scrypt::hashPassword(rstudioapi::askForPassword("Choose a dashboard password"))`.
+- **It fails closed:** with no login set, the app refuses to start.
+- **v2:** move to Argon2id like REV, inside the Next.js rebuild.
 
 ---
 
@@ -314,7 +313,7 @@ Each step: Claude gives you the code and explains it, you type it, run the check
 1. **Separate showcase**, linked from `/dashboard`? (Recommended: yes.)
 2. **Data:** business sales only for v1, community data later? (Recommended: yes.)
 3. **Hosting:** Connect Cloud from a public GitHub repo, or stick with shinyapps.io as the roadmap says?
-4. **Login:** skip `shinymanager` for v1? (Recommended: yes.)
+4. **Login:** decided Nov 28: add `shinymanager` with the login in environment variables.
 5. **Folder name:** `rev-shiny-forecast` OK, or something else?
 6. Anything to add or cut from the charts, filters, or tooltips in parts 5 and 6?
 

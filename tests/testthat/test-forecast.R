@@ -58,3 +58,20 @@ test_that("the sentences explain a sale in the days we compare with", {
   expect_length(sentences, 3)
   expect_match(sentences[1], "which included the fall sale")
 })
+
+test_that("the app refuses to start when the login isn't set up", {
+  withr::local_envvar(REV_DASHBOARD_USER = "", REV_DASHBOARD_PASSWORD_HASH = "")
+  expect_error(dashboard_credentials(), "login isn't set up")
+})
+
+test_that("only the right password gets in", {
+  # A made-up password that exists only inside this test.
+  withr::local_envvar(
+    REV_DASHBOARD_USER = "test-user",
+    REV_DASHBOARD_PASSWORD_HASH = scrypt::hashPassword("test-only-password")
+  )
+  check <- shinymanager::check_credentials(dashboard_credentials())
+  expect_true(check("test-user", "test-only-password")$result)
+  expect_false(check("test-user", "wrong-password")$result)
+  expect_false(check("someone-else", "test-only-password")$result)
+})

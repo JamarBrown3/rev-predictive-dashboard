@@ -1,10 +1,20 @@
-# REV Forecast: predicts the next 7 or 14 days of sales for REV's three
+# REV Predictive Dashboard: predicts the next 7 or 14 days of sales for REV's three
 # sample businesses. Shiny has already loaded everything in R/ before this
 # file runs. Run it with the Run App button in RStudio.
 library(shiny)
 library(bslib)
 
 sales <- load_sales()
+credentials <- dashboard_credentials() # stops here if the login isn't set up
+
+# Wording on the sign-in page.
+shinymanager::set_labels(
+  language = "en",
+  "Please authenticate" = "Sign in to REV Predictive Dashboard",
+  "Username:" = "Username",
+  "Password:" = "Password",
+  "Login" = "Sign in"
+)
 
 # REV's colors and fonts (from client/src/styles/tokens.css). These are the
 # light ones; www/rev.css swaps in the dark ones when dark mode is on.
@@ -26,11 +36,20 @@ table_toggle <- function(output_id) {
   )
 }
 
-ui <- page_sidebar(
-  window_title = "REV Forecast: what happens next", # the browser tab's name
+# secure_app() shows a sign-in page first; the dashboard only loads after a
+# correct username and password.
+ui <- shinymanager::secure_app(
+  theme = rev_theme,
+  language = "en",
+  head_auth = tagList(
+    tags$title("Sign in: REV Predictive Dashboard"), # the tab's name
+    tags$link(rel = "stylesheet", href = "rev.css")
+  ),
+  page_sidebar(
+  window_title = "REV Predictive Dashboard", # the browser tab's name
   title = div(
     class = "d-flex align-items-center justify-content-between w-100 gap-2",
-    "REV Forecast: what happens next",
+    "REV Predictive Dashboard",
     # Light/dark switch. It starts with what the visitor's device prefers.
     input_dark_mode(id = "mode")
   ),
@@ -84,9 +103,14 @@ ui <- page_sidebar(
     p("The forecast uses ETS, a standard method that learns a business's normal level, its trend, and its weekly pattern, then rolls them forward. One-off days like a sale are left out first, because they aren't a normal week."),
     p("It has only 60 days to learn from, so it looks 14 days ahead at most. It can't know about future sales or holidays, so the likely range matters more than the single number.")
   )
-)
+))
 
 server <- function(input, output, session) {
+  # Checks the sign-in. Nothing below runs for a visitor until it passes.
+  shinymanager::secure_server(
+    check_credentials = shinymanager::check_credentials(credentials)
+  )
+
   # reactive() is like React's useMemo: it recalculates only when an input it
   # uses changes, and everything that uses it updates together.
   days <- reactive(one_business(sales, input$business))

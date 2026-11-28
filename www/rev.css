@@ -79,3 +79,16 @@ button:focus-visible {
   outline: 3px solid var(--rev-focus);
   outline-offset: 2px;
 }
+
+/* The sign-in page: one centered column up to 400px wide, with a 16px gap
+   from the screen edges on phones. */
+.panel-auth {
+  padding: 0 16px;
+}
+
+.panel-auth .row > [class*="col-"] {
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}

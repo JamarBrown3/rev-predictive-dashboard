@@ -92,3 +92,11 @@ button:focus-visible {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* iPhones zoom in when you tap a text box with text under 16px. Keep the
+   sign-in boxes and the business picker at 16px so the page stays still. */
+.panel-auth input,
+.selectize-input,
+.selectize-input input {
+  font-size: 16px;
+}
